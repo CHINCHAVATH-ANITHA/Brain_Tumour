@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brain Tumor Awareness</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      padding: 20px;
+      color: #333;
+    }
+    header {
+      text-align: center;
+      padding: 20px;
+      background-color: #005f73;
+      color: white;
+    }
+    .content {
+      max-width: 800px;
+      margin: auto;
+    }
+    img {
+      width: 100%;
+      max-height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Brain Tumor Awareness</h1>
+  <p>Understanding the causes, symptoms, and treatments</p>
+</header>
+
+<div class="content">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Brain_MRI.jpg/640px-Brain_MRI.jpg" alt="Brain MRI">
+  
+  <h2>What is a Brain Tumor?</h2>
+  <p>A brain tumor is a growth of abnormal cells in the brain. Tumors can be benign (noncancerous) or malignant (cancerous).</p>
+
+  <h2>Common Symptoms</h2>
+  <ul>
+    <li>Headaches</li>
+    <li>Seizures</li>
+    <li>Memory loss</li>
+    <li>Vision or speech issues</li>
+  </ul>
+
+  <h2>Treatment Options</h2>
+  <p>Treatment may include surgery, radiation therapy, and chemotherapy, depending on the tumor type and stage.</p>
+</div>
+
+</body>
+</html>
